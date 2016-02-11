@@ -1,7 +1,7 @@
 Welcome to the betaBot2016 wiki!
 
 # Getting the code
-* When cloning this, be sure to name the folder 'BetaBot' not betaBot2016
+* When cloning this, be sure to name your local folder 'BetaBot' not betaBot2016
 * You will need to add the NetworkTables.jar and WPILib.jar to the Project properties / Java Build Path / Libraries
 
 # Tasks
