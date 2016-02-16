@@ -11,3 +11,10 @@ Welcome to the betaBot2016 wiki!
 * Update the image processing to the latest version of GRIP
 * Tune the image processing turn PID
 * Test the LIDAR drive to distance
+* Image Process Fallback Procedure
+  + Axis camera connected to the robot
+  + configure axis camera
+  + verify that you can connect to the Axis camera from a PC on the robot network
+  + run GRIP on driver station or on another PC for testing purposes
+  + replace the current webcam input with an IP cam input and set for the AXIS camera
+  + Run the GRIP pipeline on the computer and verify that the outputs are being generated.
